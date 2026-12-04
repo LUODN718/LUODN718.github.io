@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9ff">
+  <title>Dingning Luo | Computer Vision &amp; Edge AI</title>
+  <meta name="description" content="Dingning Luo, undergraduate in Electronic and Information Engineering at MUST, focusing on computer vision, model compression, and embedded deployment.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dingning Luo | Computer Vision &amp; Edge AI">
+  <meta property="og:description" content="Computer vision, lightweight models, and on-device embedded deployment.">
+  <link rel="icon" type="image/png" href="assets/mark.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="wordmark" href="#top" aria-label="Dingning Luo, back to top"><span class="brand-mark" aria-hidden="true">DL</span><span>Dingning Luo</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">Education &amp; Skills</a>
+      </nav>
+      <a class="header-link" href="https://github.com/LUODN718" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker">Computer Vision <span aria-hidden="true">/</span> Edge AI</p>
+        <h1 id="name">Dingning <span>Luo</span></h1>
+        <p class="intro">Undergraduate in Electronic &amp; Information Engineering at Macau University of Science and Technology (MUST). I research lightweight vision models and deploy on-device inference on resource-constrained MCUs such as STM32 and ESP32.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Research &amp; Projects</a>
+          <a class="button secondary" href="https://github.com/LUODN718" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-stage">
+          <img src="assets/dingning-luo.jpg" width="600" height="600" alt="Dingning Luo">
+        </div>
+        <figcaption><span>MUST</span><span>Electronic &amp; Information Eng. · 2027</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">Research &amp; Projects</h2><span>01</span></div>
+      <article class="featured" aria-labelledby="segdis">
+        <div class="featured-copy">
+          <p class="eyebrow">First Author <span aria-hidden="true">/</span> arXiv Preprint</p>
+          <h3 id="segdis">SegDis</h3>
+          <p class="featured-subtitle">Decoupled Foreground Segmentation &amp; Discrimination for Salient and Camouflaged Objects</p>
+          <p class="copy">In scenes where salient and camouflaged objects coexist, SegDis first localizes foreground regions and then discriminates object categories via foreground–background contrast. I led model implementation, experimental design, and manuscript writing.</p>
+          <div class="project-links">
+            <a class="button primary small" href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">Read Paper</a>
+            <a class="button secondary small" href="https://github.com/LUODN718/Seg2Dis" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+          </div>
+          <p class="project-note">The repository currently provides the project overview; code, checkpoints, and evaluation scripts will be released soon.</p>
+        </div>
+        <div class="featured-panel">
+          <div class="diagram">
+            <div class="diagram-head"><span>SegDis Pipeline</span><span>USC12K</span></div>
+            <div class="diagram-steps">
+              <div class="diagram-step">
+                <div class="mask foreground" aria-hidden="true"><i></i><b></b></div>
+                <span>Foreground Seg.</span>
+              </div>
+              <div class="connector" aria-hidden="true"></div>
+              <div class="diagram-step">
+                <div class="mask discrimination" aria-hidden="true"><i></i><b></b></div>
+                <span>Discrimination</span>
+              </div>
+            </div>
+          </div>
+          <dl class="metrics">
+            <div><dt>FG-mIoU</dt><dd>68.98<span>%</span></dd></div>
+            <div><dt>mIoU</dt><dd>78.35<span>%</span></dd></div>
+            <div><dt>Params vs. USCNet</dt><dd>~1/8</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project">
+          <p class="eyebrow">Device Lead <span aria-hidden="true">/</span> Sep – Dec 2025</p>
+          <h3>Multi-Platform Edge Vision Deployment</h3>
+          <p class="copy">Built end-to-end model conversion, cross-compilation, and firmware flashing workflows on STM32F7 and Arduino Nano 33 BLE. Developed bidirectional UART communication and a desktop GUI to monitor real-time inference latency and memory usage.</p>
+          <ul class="tags" aria-label="Technologies"><li>STM32</li><li>Arduino</li><li>TFLite Micro</li></ul>
+          <a class="detail-link" href="https://github.com/LUODN718/STM32_GUI" target="_blank" rel="noopener noreferrer">View GUI Repository</a>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Core Member <span aria-hidden="true">/</span> Oct 2026 – Present</p>
+          <h3>Edge-Oriented Vision Backbone Optimization</h3>
+          <p class="copy">Built a reproducible ImageNet-1K training and evaluation pipeline exploring multi-resolution inference, independent normalization calibration, and dynamic early-exit, progressing toward quantization and ESP32 deployment.</p>
+          <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>Dynamic Inference</li><li>ESP32</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2><span>02</span></div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="timeline-date">Jun – Aug 2026 <span>Zhuhai, China</span></p>
+          <div>
+            <h3>Huafa Investment Holdings Group</h3>
+            <p class="role">AI Agent Intern</p>
+            <p class="copy">Built hybrid retrieval and citation-grounded QA pipelines for enterprise knowledge bases. Developed OCR layout analysis and PDF/PPTX parsing validation tools, and automated batch evaluation of answer accuracy and citation fidelity using pytest and vLLM.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Jun – Aug 2025 <span>Shenzhen, China</span></p>
+          <div>
+            <h3>CET Electric Technology</h3>
+            <p class="role">Communication Equipment Intern</p>
+            <p class="copy">Developed Python-based Modbus testing tools for smart gateways to automate packet parsing, register read/write, and report export. Built a slave simulator to verify gateway exception responses and fault handling.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="section-heading"><h2 id="about-title">Education &amp; Skills</h2><span>03</span></div>
+      <div class="about-grid">
+        <article class="about-block">
+          <p class="eyebrow">Sep 2023 – Jul 2027</p>
+          <h3>Macau University of Science and Technology</h3>
+          <p class="role">B.Eng. in Electronic and Information Engineering (Expected)</p>
+          <ul class="awards">
+            <li>Second Prize (Provincial), 16th Lanqiao Cup — MCU Design &amp; Development</li>
+            <li>First Prize, IEEE Macau Spring Cup — C Programming</li>
+            <li>Hardware Design Member, IEEE Macau Student Branch</li>
+          </ul>
+        </article>
+        <dl class="skill-list">
+          <div><dt>Computer Vision</dt><dd>Python, PyTorch, Object Detection, Semantic Segmentation, Model Quantization</dd></div>
+          <div><dt>Embedded Systems</dt><dd>C, STM32, ESP32, TFLite Micro, UART, I²C, SPI, Modbus</dd></div>
+          <div><dt>AI Engineering</dt><dd>RAG, OCR, MCP, vLLM, Automated Evaluation</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top" aria-label="Dingning Luo, back to top"><span class="brand-mark" aria-hidden="true">DL</span><span>Dingning Luo</span></a>
+      <div><a href="https://github.com/LUODN718" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
