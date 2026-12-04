@@ -68,11 +68,11 @@ code {
   min-width: 0;
 }
 .header-avatar {
-  flex: 0 0 116px;
-  width: 116px;
-  height: 116px;
+  flex: 0 0 124px;
+  width: 124px;
+  height: 124px;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center;
   border-radius: 50%;
   border: 1px solid var(--line);
 }
@@ -339,9 +339,9 @@ code {
     gap: 0.85rem;
   }
   .header-avatar {
-    flex: 0 0 86px;
-    width: 86px;
-    height: 86px;
+    flex: 0 0 92px;
+    width: 92px;
+    height: 92px;
   }
   .paper-viewer iframe {
     height: 380px;
