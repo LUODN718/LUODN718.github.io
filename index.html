@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Dingning Luo — Computer Vision &amp; Edge AI</title>
-  <meta name="description" content="Dingning Luo, B.Eng. student in Electronic and Information Engineering at MUST, focusing on computer vision, model compression, and embedded Edge AI deployment.">
+  <title>Dingning Luo — Computer Vision &amp; Embedded Edge AI</title>
+  <meta name="description" content="Dingning Luo, incoming M.Sc. student at NTU (Class of 2028) and B.Eng. student in Electronic and Information Engineering at MUST (Class of 2027), focusing on computer vision, lightweight model compression, and embedded AI inference deployment.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Dingning Luo — Computer Vision &amp; Edge AI">
-  <meta property="og:description" content="Computer vision, lightweight models, and on-device embedded deployment.">
+  <meta property="og:title" content="Dingning Luo — Computer Vision &amp; Embedded Edge AI">
+  <meta property="og:description" content="Visual perception, lightweight model compression, and on-device embedded AI deployment.">
   <link rel="icon" type="image/png" href="assets/mark.png">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body id="top">
   <div class="page">
@@ -27,9 +27,9 @@
         <img class="header-avatar" src="assets/dingning-luo.jpg" alt="Dingning Luo" width="296" height="370">
         <div class="identity-text">
           <h1>Dingning Luo <span class="cn-name">罗丁宁</span></h1>
-          <p class="subtitle">B.Eng. Student in Electronic &amp; Information Engineering</p>
-          <p class="subtitle-school">Macau University of Science and Technology (MUST)</p>
-          <p class="subtitle-focus">Computer Vision &middot; On-Device Edge AI &middot; Industrial AI</p>
+          <p class="subtitle">Incoming M.Sc. Student in Electronic &amp; Information Engineering (Interdisciplinary AI) &middot; NTU (Class of 2028)</p>
+          <p class="subtitle-school">B.Eng. Student in Electronic &amp; Information Engineering &middot; MUST (Class of 2027)</p>
+          <p class="subtitle-focus">Visual Perception &middot; Embedded AI &middot; On-Device Deployment &amp; Inference Acceleration</p>
           <div class="profile-links" aria-label="External profiles">
             <a href="https://github.com/LUODN718" target="_blank" rel="noopener noreferrer">[GitHub]</a>
             <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">[arXiv]</a>
@@ -44,21 +44,23 @@
       <section class="bio-section" aria-label="Biography">
         <div class="bio-col">
           <p>
-            I am a final-year undergraduate (Class of 2027) in <strong>Electronic and Information Engineering</strong> at
-            <a href="https://www.must.edu.mo/" target="_blank" rel="noopener noreferrer">Macau University of Science and Technology (MUST)</a>.
-            My work sits at the intersection of <strong>Computer Vision</strong> and <strong>On-Device Edge AI</strong>, bridging algorithmic efficiency with real-world embedded hardware.
+            I am a final-year B.Eng. student (Class of 2027) in <strong>Electronic and Information Engineering</strong> at
+            <a href="https://www.must.edu.mo/" target="_blank" rel="noopener noreferrer">Macau University of Science and Technology (MUST)</a>,
+            and an incoming M.Sc. student (Class of 2028) in <strong>Electronic &amp; Information Engineering (Interdisciplinary AI)</strong> at
+            <a href="https://www.ntu.edu.sg/" target="_blank" rel="noopener noreferrer">Nanyang Technological University (NTU)</a>, Singapore.
+            My work sits at the intersection of <strong>Visual Perception</strong>, <strong>Lightweight Model Compression</strong>, and <strong>Embedded AI Deployment</strong>, bridging algorithmic efficiency with real-world edge hardware.
           </p>
           <p class="thrust-lead">My current research and engineering efforts focus on two main directions:</p>
           <ul class="thrust-list">
             <li>
-              <strong>Lightweight &amp; Unified Visual Perception</strong>: Designing compact architectures for challenging visual scenes—such as unified salient and camouflaged object segmentation (<a href="#segdis">SegDis</a>)—and exploring structured pruning, dynamic early-exit, and adaptive quantization for edge vision backbones.
+              <strong>Lightweight &amp; Unified Visual Perception</strong>: Designing compact architectures for challenging visual scenes—such as unified salient and camouflaged object segmentation (<a href="#segdis">SegDis</a>)—and developing multi-domain feature sieving (<a href="#sievenet">SieveNet</a>), frequency–spatial fusion, structured pruning, knowledge distillation, and INT8 quantization for edge vision backbones.
             </li>
             <li>
-              <strong>TinyML &amp; Embedded Deployment</strong>: Bringing deep neural networks onto resource-constrained microcontrollers (STM32, ESP32, Arduino Nano 33 BLE) with end-to-end quantization, cross-compilation, and real-time latency/memory profiling.
+              <strong>TinyML &amp; Embedded AI Deployment</strong>: Bringing deep vision models onto resource-constrained microcontrollers (ESP32-S3, STM32, Arduino Nano 33 BLE) with full-integer INT8 quantization pipelines, FreeRTOS dual-core asynchronous inference, TFLM + ESP-NN acceleration, cache/memory tuning, and C++17 benchmarking.
             </li>
           </ul>
           <p class="status-note">
-            I am currently applying for <strong>2027 Fall Master's programs</strong> and am always open to research collaborations or R&amp;D internships in Edge AI, Embedded Systems, Computer Vision, and Industrial AI.
+            Admitted to <strong>NTU Singapore (Class of 2028)</strong>, I am open to research collaborations and R&amp;D internships (Shenzhen / Macao / Zhuhai) in Visual Perception, Embedded AI, and On-Device Inference Acceleration.
           </p>
         </div>
       </section>
@@ -68,16 +70,20 @@
         <h2>News</h2>
         <ul class="news-list">
           <li>
-            <span class="news-date">[Nov 2026]</span>
-            Our preprint <strong>SegDis</strong> (first author) on decoupled salient &amp; camouflaged object segmentation is now available on <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">arXiv</a>!
+            <span class="news-date">[Dec 2026]</span>
+            Open-sourced <a href="https://github.com/LUODN718/SieveNet" target="_blank" rel="noopener noreferrer"><strong>SieveNet</strong></a>, a multi-domain (Channel + Frequency + Spatial) feature sieving network for TinyML ImageNet-1K inference—achieving <strong>59.65% Top-1</strong> with <strong>&minus;35.3% MACs</strong> and <strong>&minus;76.9% B02 INT8 peak activation</strong> vs. MCUNet-in2 (pure CE, zero KD).
           </li>
           <li>
-            <span class="news-date">[Oct 2026]</span>
-            Started working on unified lightweight vision backbone optimization for edge MCUs (multi-resolution inference, early-exit, and ESP32 quantization).
+            <span class="news-date">[2026]</span>
+            Admitted to <strong>Nanyang Technological University (NTU), Singapore</strong> as an incoming M.Sc. student (Class of 2028) in Electronic &amp; Information Engineering (Interdisciplinary AI)!
+          </li>
+          <li>
+            <span class="news-date">[Nov 2026]</span>
+            Our preprint <strong>SegDis</strong> (first author) on decoupled salient &amp; camouflaged object segmentation is available on <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">arXiv</a> and submitted to <strong>CVPR 2027</strong>, along with a co-authored frequency–spatial fusion submission.
           </li>
           <li>
             <span class="news-date">[Aug 2026]</span>
-            Completed my summer internship as an <strong>AI Agent Intern</strong> at Huafa Investment Holdings Group (Zhuhai), building RAG/MCP pipelines and vLLM evaluation suites.
+            Completed my summer internship as an <strong>AI Agent Intern</strong> at Huafa Investment Holdings Group (Zhuhai), building MinerU&ndash;WeKnora&ndash;DeerFlow (MCP) layout parsing and vLLM evaluation pipelines.
           </li>
           <li>
             <span class="news-date">[Dec 2025]</span>
@@ -89,40 +95,78 @@
       <!-- Publications -->
       <section id="publications" class="block">
         <h2>Publications &amp; Preprints</h2>
-        <article id="segdis" class="pub-item">
-          <div class="pub-info">
-            <h3 class="pub-title">
-              <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">SegDis: Decoupled Foreground Segmentation and Type Discrimination for Salient and Camouflaged Objects</a>
-            </h3>
-            <p class="pub-authors"><strong>Dingning Luo*</strong> et al. <span class="equal-note">(*Co-first author, listed first)</span></p>
-            <p class="pub-venue"><em>arXiv preprint arXiv:2611.11378</em>, 2026 (Under Review)</p>
-            <p class="pub-links">
-              <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">[arXiv]</a>
-              <a href="assets/segdis-paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
-              <a href="https://github.com/LUODN718/Seg2Dis" target="_blank" rel="noopener noreferrer">[code]</a>
-            </p>
-            <p class="pub-desc">
-              A two-stage decoupled architecture built on PVT-v2-B2 that first localizes foreground targets and then discriminates salient vs. camouflaged categories via foreground–background contrast, achieving 68.98% FG-mIoU and 78.35% mIoU on USC12K with ~1/8 the parameters of USCNet.
-            </p>
-          </div>
-          <div class="paper-viewer">
-            <div class="paper-viewer-bar">
-              <span>Interactive Paper Preview &mdash; Scroll to Read</span>
-              <a href="assets/segdis-paper.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF &nearr;</a>
+        <div class="pub-list">
+          <article id="segdis" class="pub-item">
+            <div class="pub-info">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">SegDis: Foreground Segmentation Followed by Type Discrimination for Salient and Camouflaged Object Detection</a>
+              </h3>
+              <p class="pub-authors"><strong>Dingning Luo*</strong>, Shuo Dou*, Tong Jiang*, Zhenhua Duan, Jiachen Zhu, Xianfeng Li<sup>&dagger;</sup> <span class="equal-note">(*Equal contribution, listed first; &dagger;Corresponding author)</span></p>
+              <p class="pub-venue"><em>arXiv preprint arXiv:2611.11378</em>, 2026 (Submitted to CVPR 2027)</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2611.11378" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <a href="assets/segdis-paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <a href="https://github.com/LUODN718/Seg2Dis" target="_blank" rel="noopener noreferrer">[Code (Coming Soon)]</a>
+              </p>
+              <p class="pub-desc">
+                A two-stage decoupled &ldquo;segment-then-discriminate&rdquo; framework that explicitly separates task-agnostic foreground support estimation (FLR) from relation-conditioned type assignment (RTA, +0.182M params) via foreground&ndash;background semantic contrast, dual-query interaction, and bounded correction&mdash;requiring no task prompts while improving FG-mIoU by +3.14% and lowering CSCS from 7.00 to 5.75. On USC12K, SegDis achieves <strong>68.98% FG-mIoU / 78.35% mIoU</strong> with PVT-v2-B2 (<strong>28.80M params</strong>, ~1/8 of USCNet, 379 MiB peak VRAM, 20.2 FPS), scales to <strong>71.89% / 80.42% SOTA</strong> with VMamba-S, and attains <strong>89.2% / 95.0%</strong> zero-shot type consistency across 9 traditional SOD/COD benchmarks.
+              </p>
             </div>
-            <iframe src="assets/segdis-paper.pdf#navpanes=0&amp;view=FitH" title="SegDis Paper PDF" loading="lazy"></iframe>
-          </div>
-        </article>
+            <div class="paper-viewer">
+              <div class="paper-viewer-bar">
+                <span>Interactive Paper Preview &mdash; Scroll to Read</span>
+                <a href="assets/segdis-paper.pdf" target="_blank" rel="noopener noreferrer">Open Full PDF &nearr;</a>
+              </div>
+              <iframe src="assets/segdis-paper.pdf#navpanes=0&amp;view=FitH" title="SegDis Paper PDF" loading="lazy"></iframe>
+            </div>
+          </article>
+
+          <article id="freq-spatial" class="pub-item pub-compact">
+            <div class="pub-info">
+              <h3 class="pub-title">Contextualizing Local Frequency Representations with Global Spatial Information</h3>
+              <p class="pub-authors">Co-author <span class="equal-note">(Contributed to frequency&ndash;spatial fusion research)</span></p>
+              <p class="pub-venue"><em>Under Review at CVPR 2027</em></p>
+            </div>
+          </article>
+        </div>
       </section>
 
       <!-- Selected Projects -->
       <section id="projects" class="block">
         <h2>Selected Projects</h2>
         <div class="item-list">
-          <article class="entry">
+          <article id="sievenet" class="entry">
+            <div class="entry-head">
+              <h3>SieveNet: Multi-Domain Feature Sieving Network for TinyML ImageNet-1K Inference</h3>
+              <span class="entry-meta">Author &middot; Oct &ndash; Dec 2026</span>
+            </div>
+            <p>
+              Designed a pure-Cross-Entropy (zero KD), MCU-friendly lightweight CNN built on MCUNet-in2 / DCR2. Preserving full <code>160&times;160</code> RGB inputs and inter-block residual interfaces, SieveNet performs structured <strong>Channel + Frequency (Detail) + Spatial</strong> feature sieving directly inside the five highest-cost inverted residual blocks (<code>B02&ndash;B04</code>, <code>B06&ndash;B07</code>). On official ImageNet-1K Val50k, <strong>SieveNet-F</strong> achieves <strong>59.65% Top-1 / 82.23% Top-5</strong> with <strong>43.53M MACs</strong> (&minus;35.3% vs. MCUNet-in2, &minus;24.6% vs. DCR2-160), <strong>716.8K parameters</strong>, and <strong>75.0 KiB</strong> B02 INT8 peak activation (&minus;76.9% vs. MCUNet-in2), outperforming the static resolution scaling frontier by <strong>+2.11 pp</strong>. <strong>SieveNet-FS</strong> adds Self-CAM spatial sieving (<strong>58.87% Top-1</strong> at 42.41M MACs and 74.0 KiB peak).
+            </p>
+            <p class="entry-links">
+              <a href="https://github.com/LUODN718/SieveNet" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+              <span class="tech-inline">PyTorch &middot; TinyML &middot; Feature Sieving &middot; ImageNet-1K &middot; MCU</span>
+            </p>
+          </article>
+
+          <article id="mcunet-esp32s3" class="entry">
+            <div class="entry-head">
+              <h3>MCUNet-ESP32S3: TinyML Vision Model Optimization &amp; On-Device Edge Deployment</h3>
+              <span class="entry-meta">Deployment Lead &middot; Sep 2025 &ndash; Present</span>
+            </div>
+            <p>
+              Built an end-to-end ImageNet-1K edge deployment loop combining channel-routed / Haar-wavelet sparse compression (materialized Path 0 subnet at <strong>59.72% INT8 Top-1</strong> on Val50k), an automated <code>PyTorch &rarr; ONNX (Conv+BN fusion, max abs error &lt; 10<sup>&minus;5</sup>) &rarr; onnx2tf &rarr; Full-INT8 PTQ TFLite</code> pipeline (<strong>2.80 MB &rarr; 0.95 MB, 2.95&times;</strong> with per-image Top-5 parity), and a FreeRTOS dual-core asynchronous ESP32-S3 runtime over native USB OTG (12 Mbps; Core 0 streams 640&times;480 @ 20+ FPS hardware JPEG while Core 1 runs TFLM + ESP-NN SIMD). Packed dual models into a single 2.32 MB firmware with zero-pause in-place hot-swap via a shared 1 MB 16B-aligned static PSRAM pool and C++ placement new (peak Arena 529 KB &rarr; <strong>467 KB, &minus;11.7%</strong>). Expanding D-Cache to 64 KB (64B line) with 80 MHz QIO Flash reduced inference latency from 1583 ms to 1013 ms (MCUNet-in2) and <strong>764&ndash;782 ms</strong> (routed subnet, <strong>1.37&times;, &minus;27.3%</strong>), paired with a C++17/CMake (<code>-O3</code> 3.3&times; speedup) zero-copy quantized reference library and PySide6 evaluation client.
+            </p>
+            <p class="entry-links">
+              <a href="https://github.com/LUODN718/mcunet-esp32s3-edge-deploy" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+              <span class="tech-inline">C++17 &middot; ESP32-S3 &middot; FreeRTOS &middot; TFLM + ESP-NN &middot; ONNX &middot; INT8</span>
+            </p>
+          </article>
+
+          <article id="stm32-gui" class="entry">
             <div class="entry-head">
               <h3>Multi-Platform Edge Vision Deployment (TinyML)</h3>
-              <span class="entry-meta">Device Lead &middot; Sep – Dec 2025</span>
+              <span class="entry-meta">Device Lead &middot; Sep &ndash; Dec 2025</span>
             </div>
             <p>
               Built an end-to-end model conversion, cross-compilation, and firmware flashing pipeline for MCUNet-style vision models on <strong>STM32F746G-DISCO</strong>, <strong>NUCLEO-F767ZI</strong>, and <strong>Arduino Nano 33 BLE</strong>. Developed bidirectional UART communication and a desktop GUI to profile on-device inference latency and SRAM/Flash footprint in real time.
@@ -130,20 +174,6 @@
             <p class="entry-links">
               <a href="https://github.com/LUODN718/STM32_GUI" target="_blank" rel="noopener noreferrer">[GitHub / GUI]</a>
               <span class="tech-inline">STM32 &middot; Arduino &middot; TFLite Micro &middot; C/C++</span>
-            </p>
-          </article>
-
-          <article class="entry">
-            <div class="entry-head">
-              <h3>Edge-Oriented Lightweight Vision Backbone Optimization</h3>
-              <span class="entry-meta">Project Lead &middot; Oct 2026 – Present</span>
-            </div>
-            <p>
-              Constructed a reproducible ImageNet-1K training and ablation benchmark investigating structured pruning, multi-resolution dynamic inference, independent normalization calibration, wavelet-domain compression, and adaptive quantization targeting <strong>ESP32-S3</strong> edge deployment.
-            </p>
-            <p class="entry-links">
-              <a href="https://github.com/LUODN718/mcunet-esp32s3-edge-deploy" target="_blank" rel="noopener noreferrer">[GitHub]</a>
-              <span class="tech-inline">PyTorch &middot; MCUNet &middot; Model Compression &middot; ESP32-S3</span>
             </p>
           </article>
         </div>
@@ -155,21 +185,21 @@
         <div class="item-list">
           <article class="entry">
             <div class="entry-head">
-              <h3>Huafa Investment Holdings Group — AI Agent Intern</h3>
-              <span class="entry-meta">Zhuhai &middot; Jun – Aug 2026</span>
+              <h3>Huafa Investment Holdings Group &mdash; AI Agent Intern</h3>
+              <span class="entry-meta">Zhuhai &middot; Jun &ndash; Aug 2026</span>
             </div>
             <p>
-              Built hybrid retrieval and citation-grounded QA pipelines over enterprise knowledge bases using DeerFlow and MCP toolchains. Developed MinerU-based OCR layout parsing and PDF/PPTX validation tools, and automated batch evaluation of answer accuracy and citation fidelity with <code>pytest</code> and local <code>vLLM</code> serving.
+              Led complex document layout parsing governance, MCP validation tooling, and batch LLM evaluation for enterprise document QA and knowledge bases. Connected the end-to-end <code>MinerU &mdash; WeKnora &mdash; DeerFlow (MCP)</code> pipeline with OCR text/figure extraction and table image cropping; developed an automated PDF/PPTX screening tool integrating page counts, token-level F1, and visual inspection; and built an automated QA benchmarking pipeline and troubleshooting guide using <code>Easy Dataset</code>, <code>pytest</code>, and locally served <code>vLLM</code>.
             </p>
           </article>
 
           <article class="entry">
             <div class="entry-head">
-              <h3>CET Electric Technology — Communication Equipment Intern</h3>
-              <span class="entry-meta">Shenzhen &middot; Jun – Aug 2025</span>
+              <h3>CET Electric Technology &mdash; Embedded Software Intern</h3>
+              <span class="entry-meta">Shenzhen &middot; Jun &ndash; Aug 2025</span>
             </div>
             <p>
-              Engineered Python-based Modbus automated testing utilities for smart industrial gateways covering packet parsing, register read/write, and report export. Implemented a host-side slave simulator to validate gateway exception handling and fault recovery.
+              Worked on the <strong>PMC-53A three-phase smart energy meter</strong>: contributed to device-side C core menu navigation (dot-matrix LCD HMI and parameter configuration) and low-level driver development; built Python RS-485 / Modbus RTU data-acquisition and register verification utilities for batch comparison; and developed a host-side simulation environment covering multi-device timeout, packet-loss, and malformed-frame edge cases to isolate defects and establish troubleshooting playbooks.
             </p>
           </article>
         </div>
@@ -178,31 +208,46 @@
       <!-- Education, Honors & Skills -->
       <section id="about" class="block">
         <h2>Education, Honors &amp; Skills</h2>
-        <div class="edu-block">
-          <div class="entry-head">
-            <h3>Macau University of Science and Technology (MUST)</h3>
-            <span class="entry-meta">Sep 2023 – Jul 2027 (Expected)</span>
+        <div class="edu-list">
+          <div class="edu-block">
+            <div class="entry-head">
+              <h3>Nanyang Technological University (NTU)</h3>
+              <span class="entry-meta">Class of 2028 &middot; Singapore</span>
+            </div>
+            <p class="edu-degree">M.Sc. in Electronic and Information Engineering (Interdisciplinary AI) &mdash; Admitted / Incoming</p>
           </div>
-          <p class="edu-degree">B.Eng. in Electronic and Information Engineering</p>
-          <ul class="compact-list">
-            <li><strong>Second Prize (Provincial)</strong>, 16th Lanqiao Cup — MCU Design &amp; Development</li>
-            <li><strong>First Prize</strong>, IEEE Macau Spring Cup — C Programming</li>
-            <li><strong>Hardware Design Member</strong>, IEEE Macau Student Branch</li>
-          </ul>
+
+          <div class="edu-block">
+            <div class="entry-head">
+              <h3>Macau University of Science and Technology (MUST)</h3>
+              <span class="entry-meta">Sep 2023 &ndash; Jul 2027 (Expected) &middot; Macao</span>
+            </div>
+            <p class="edu-degree">B.Eng. in Electronic and Information Engineering</p>
+            <p class="edu-note">Research Focus: On-Device Computer Vision, Lightweight Model Compression, and Embedded AI Inference Deployment</p>
+            <ul class="compact-list">
+              <li><strong>Second Prize (Provincial)</strong>, 16th Lanqiao Cup &mdash; MCU Design &amp; Development</li>
+              <li><strong>First Prize</strong>, IEEE Macau Spring Cup &mdash; C Programming</li>
+              <li><strong>Campus &amp; Community</strong>: Hardware Design Member, IEEE Macau Student Branch &middot; Member, Secretary Dept., Student Union of FIE (MUST) &middot; Outstanding Member, BUPT AI Summer Camp</li>
+            </ul>
+          </div>
         </div>
 
         <dl class="skills-table">
           <div>
-            <dt>Computer Vision</dt>
-            <dd>Python, PyTorch, Semantic Segmentation, Object Detection, Model Pruning &amp; Quantization</dd>
+            <dt>Algorithms &amp; Models</dt>
+            <dd>CNNs, Vision Transformers (ViTs), Image Classification, Object Detection, Semantic Segmentation, Model Pruning, Knowledge Distillation, INT8 Quantization, Edge Lightweight Design</dd>
           </div>
           <div>
-            <dt>Embedded &amp; Edge</dt>
-            <dd>C, STM32, ESP32, TFLite Micro, ONNX, UART, I²C, SPI, Modbus, PCB Design</dd>
+            <dt>Frameworks &amp; Edge</dt>
+            <dd>C / C++17, Python, CMake, PyTorch, ONNX, TFLite Micro (TFLM), ESP32-S3, STM32, FreeRTOS Dual-Core, Cache &amp; Memory Tuning</dd>
           </div>
           <div>
-            <dt>AI Engineering</dt>
-            <dd>RAG, AI Agents, MCP, OCR (MinerU), vLLM, Automated Evaluation</dd>
+            <dt>Interfaces &amp; AI Eng.</dt>
+            <dd>USB OTG, UART, I&sup2;C, SPI, Modbus RTU, OCR Layout Parsing (MinerU), RAG, MCP, vLLM Automated Evaluation</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>IELTS 6.5, CET-4 (proficient in academic paper writing and cross-team technical communication)</dd>
           </div>
         </dl>
       </section>
